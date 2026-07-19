@@ -1,0 +1,17 @@
+package com.paytm.urlshortener.dto;
+
+import jakarta.validation.constraints.NotBlank;
+
+public class ShortenRequest {
+
+    @NotBlank(message = "URL cannot be empty")
+    private String url;
+
+    public String getUrl() {
+        return url;
+    }
+
+    public void setUrl(String url) {
+        this.url = url;
+    }
+}
